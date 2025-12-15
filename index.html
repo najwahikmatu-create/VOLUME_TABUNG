@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Volume Tabung 🧪</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #e6ffee, #c3f7d1); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+        }
+        h1 {
+            color: #3cb371; 
+            margin-bottom: 20px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+        input[type="number"]:focus {
+            border-color: #3cb371;
+            outline: none;
+        }
+        button {
+            background-color: #3cb371;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+        button:hover {
+            background-color: #2e8b57;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Tabung</h1>
+        <p>Rumus Volume (V) = 3,14 × Jari-Jari × Jari-Jari × Tinggi</p>
+        <div class="input-group">
+            <label for="jarijari">Jari-Jari (r):</label>
+            <input type="number" id="jarijari" placeholder="Masukkan Jari-Jari" required>
+        </div>
+        <div class="input-group">
+            <label for="tinggi">Tinggi (t):</label>
+            <input type="number" id="tinggi" placeholder="Masukkan Tinggi" required>
+        </div>
+        <button onclick="hitungVolumeTabung()">Hitung Volume</button>
+    </div>
+    
+    <script src="volume_tabung.js"></script>
+</body>
+</html>
